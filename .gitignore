@@ -1,0 +1,38 @@
+# --- Python virtual environments ---
+.venv/
+venv/
+backend/.venv/
+backend/venv/
+
+# --- Python cache/build artifacts ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Logs ---
+*.log
+backend/*.log
+frontend/*.log
+
+# --- Frontend artifacts ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- Environment/config secrets ---
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# --- Editor/OS files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
